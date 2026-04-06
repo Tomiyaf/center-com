@@ -1,0 +1,5 @@
+{
+  "name": "CenterComputer E-Catalog",
+  "description": "E-catalog toko elektronik dengan fitur pencarian, filter, dan admin dashboard.",
+  "requestFramePermissions": []
+}
